@@ -113,9 +113,36 @@ Below is a list of properties that a character can have. Additionally, a "charac
 >
 > If true, the player will spawn with an item chosen from the `Item_Shield{ }` object
 
+---
+
+>> `EquipmentPool{ }` 
+>
+> Type: EquipmentPoolDef
+>
+> An object which contains all of the equipment pools that can spawn at a TNH item spawner
+
+---
+
+>> `Progressions[ ]` 
+>
+> Type: List\<TNH_Progression\>
+>
+> A list of progressions that this character can go through
+> 
+> ***NOTE:*** Most characters will only have one entry in this list
+
+
+---
+
+>> `Progressions_Endless[ ]` 
+>
+> Type: List\<TNH_Progression\>
+>
+> Currently un-tested where this slots into progression (at start of run or after last level of normal progression?)
+
 ## Starting Loadouts
 
-Starting loadouts are objects which decide what weapons and items the player starts with. You can have the following starting loadout objects:
+Starting loadouts are objects which decide what weapons and items the player starts with. These objects are properties of the character, just like the properties listed above. You can have the following starting loadout objects:
 1. `Weapon_Primary{ }`
 2. `Weapon_Secondary{ }`
 3. `Weapon_Tertiary{ }`

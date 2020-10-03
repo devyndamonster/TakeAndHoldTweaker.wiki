@@ -654,3 +654,27 @@ Object tables are essentially loot pools, which can either be automatically gene
 > Unused, but still ***must*** be declared in the character file
 
 ## Progression
+
+Progressions contain properties relating to the holds, supply points, and patrols of each level. Generally, there is only one progression entry in the `Progressions[ ]` list, and then entries in the `Levels[ ]` list is where the actual level-by-level properties are set.
+
+#### Inside a progression entry is the following:
+
+---
+
+>> `Levels[ ]` 
+>
+> Type: List\<Level\>
+>
+> The list of levels that the character will go through (in order)
+
+---
+
+#### Inside a level entry is the following:
+
+---
+
+>> `NumOverrideTokensForHold=` 
+>
+> Type: Int
+>
+> The number of tokens the character is rewarded for completing the levels `TakeChallenge{ }`

@@ -625,3 +625,5 @@ Object tables are essentially loot pools, which can either be automatically gene
 > Type: List\<FVRObject\>
 >
 > Unused, but still ***must*** be declared in the character file
+
+## Progression

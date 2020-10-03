@@ -156,7 +156,36 @@ Below are the properties of a starting loadout:
 >
 > Type: List\<ObjectTableDef\>
 >
-> A list of equipment tables which are used to determine what equipment could possibly spawn
+> A list of object tables which are used to determine what equipment could possibly spawn
+
+## Equipment Pools
+
+Equipment pools are objects which contain an ObjectTableDef for spawnable weapons, and also has the properties which decide purchase cost and the levels when the pool appears in the TNH item spawner. Each character has one EquipmentPool object, which has a list of pool entries inside it.
+
+#### The equipment pool only has one property on it's own, shown below:
+
+---
+
+>> `Entries[ ]` 
+>
+> Type: List\<PoolEntry\>
+>
+> This is a list of all possible pools that can show up in the TNH item spawner
+
+#### Each pool entry has the following properties:
+
+---
+
+>> `Type=` 
+>
+> Type: String (Enum)
+>
+> This determines where a pool will show up in the item spawner. Firearms show up on the left-most side, Equipment in the middle, and Consumables on the right
+>
+> Options:
+> - Firearm
+> - Equipment
+> - Consumable
 
 ## Object Tables
 

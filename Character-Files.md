@@ -255,4 +255,53 @@ Object tables are essentially loot pools, which can either be automatically gene
 >
 > A list of ObjectIDs that will be added to this pool. ObjectIDs can be found in the "ObjectIDs.txt" file generated in the CustomCharacter folder
 
+---
 
+>> `Eras=` 
+>
+> Type: String (Enum)
+>
+> Set this to the eras of weaponry you want to spawn in this pool
+>
+> Options:
+> - None
+> - Colonial
+> - WildWest
+> - TurnOfTheCentury
+> - WW1
+> - WW2
+> - PostWar
+> - Modern
+> - Futuristic
+> - Medieval
+
+---
+
+>> `Sets=` 
+>
+> Type: String (Enum)
+>
+> Set this to the object set of weaponry you want to spawn in this pool
+>
+> Options:
+> - Real
+> - GroundedFictional
+> - SciFiFictional
+> - Meme
+> - MF
+> - Holiday
+> - TNH
+
+---
+
+>> `Sizes=` 
+>
+> Type: String (Enum)
+>
+> Set this to the sizes of weaponry you want to spawn in this pool
+>
+> Options:
+> - None
+> - 
+> - 
+> - 

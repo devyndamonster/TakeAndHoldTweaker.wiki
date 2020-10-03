@@ -259,7 +259,7 @@ Object tables are essentially loot pools, which can either be automatically gene
 
 >> `Eras=` 
 >
-> Type: String (Enum)
+> Type: List\<String\>
 >
 > Set this to the eras of weaponry you want to spawn in this pool
 >
@@ -279,7 +279,7 @@ Object tables are essentially loot pools, which can either be automatically gene
 
 >> `Sets=` 
 >
-> Type: String (Enum)
+> Type: List\<String\>
 >
 > Set this to the object set of weaponry you want to spawn in this pool
 >
@@ -296,12 +296,147 @@ Object tables are essentially loot pools, which can either be automatically gene
 
 >> `Sizes=` 
 >
-> Type: String (Enum)
+> Type: List\<String\>
 >
 > Set this to the sizes of weaponry you want to spawn in this pool
 >
 > Options:
 > - None
-> - 
-> - 
-> - 
+> - Pocket
+> - Pistol
+> - Compact
+> - Carbine
+> - FullSize
+> - Bulky
+> - Oversize
+
+---
+
+>> `Actions=` 
+>
+> Type: List\<String\>
+>
+> Set this to the action types on the weaponry you want to spawn in this pool
+>
+> Options:
+> - None
+> - BreakAction
+> - BoltAction
+> - Revolver
+> - PumpAction
+> - LeverAction
+> - Automatic
+> - RollingBlock
+> - OpenBreach
+> - Preloaded
+> - SingleActionRevolver
+
+---
+
+>> `Modes=` 
+>
+> Type: List\<String\>
+>
+> Set this to the firing modes on the type of weaponry you want to spawn in this pool
+>
+> Options:
+> - None
+> - SemiAuto
+> - Burst
+> - FullAuto
+> - SingleFire
+
+---
+
+>> `ExcludeModes=` 
+>
+> Type: List\<String\>
+>
+> Set this to the firing modes you ***don't*** want on the weaponry you want to spawn in this pool
+>
+> Options:
+> - None
+> - SemiAuto
+> - Burst
+> - FullAuto
+> - SingleFire
+
+---
+
+>> `Feedoptions=` 
+>
+> Type: List\<String\>
+>
+> Set this to the feed options of weaponry you want to spawn in this pool
+>
+> Options:
+> - None
+> - BreachLoad
+> - InternalMag
+> - BoxMag
+> - StripperClip
+> - EnblocClip
+
+---
+
+>> `MountsAvailable=` 
+>
+> Type: List\<String\>
+>
+> Set this to the mounting types on the weaponry you want to spawn in this pool
+>
+> Options:
+> - None
+> - Picatinny
+> - Russian
+> - Muzzle
+> - Stock
+> - Bespoke
+
+---
+
+>> `RoundPowers=` 
+>
+> Type: List\<String\>
+>
+> Set this to the round powers of the weaponry you want to spawn in this pool
+>
+> Options:
+> - None
+> - Tiny
+> - Pistol
+> - Shotgun
+> - Intermediate
+> - FullPower
+> - AntiMaterial
+> - Ordnance
+> - Exotic
+> - Fire
+
+---
+
+>> `Features=` 
+>
+> Type: List\<String\>
+>
+> Set this to the types of attachment features for the attachments you want to spawn in this pool
+>
+> ***NOTE:*** I'm pretty sure this is only used if the pool is for attachments, not weapons
+>
+> Options:
+> - None
+> - IronSight
+> - Magnification
+> - Reflex
+> - Suppression
+> - Stock
+> - Laser
+> - Illumination
+> - Grip
+> - Decoration
+> - RecoilMitigation
+> - BarrelExtension
+> - Adapter
+> - Bayonet
+> - ProjectileWeapon
+> - Bipod

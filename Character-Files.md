@@ -187,6 +187,54 @@ Equipment pools are objects which contain an ObjectTableDef for spawnable weapon
 > - Equipment
 > - Consumable
 
+---
+
+>> `TokenCost=` 
+>
+> Type: Int
+>
+> Cost of purchasing an item from this pool at the TNH item spawner
+
+---
+
+>> `TokenCost_Limited=` 
+>
+> Type: Int
+>
+> Cost of purchasing an item from this pool at the TNH item spawner (When playing on limited ammo mode)
+
+---
+
+>> `MinLevelAppears=` 
+>
+> Type: Int
+>
+> The level that this pool can start appearing at. TNH starts at level 0, so if set to 0, this pool will appear on the first level
+
+---
+
+>> `MaxLevelAppears=` 
+>
+> Type: Int
+>
+> The highest level that this pool can appear at
+
+---
+
+>> `Rarity=` 
+>
+> Type: Int
+>
+> Sets how likely this pool is to appear. Default is usually 1, and higher values represent rarer pools
+
+---
+
+>> `TableDef{ }` 
+>
+> Type: ObjectTableDef
+>
+> The object table which determines what kinds of weapons can spawn from this pool entry
+
 ## Object Tables
 
 Object tables are essentially loot pools, which can either be automatically generated based on set parameters, or manually created using IDOverrides. Below is a list of properties for the ObjectTableDef object

@@ -440,3 +440,111 @@ Object tables are essentially loot pools, which can either be automatically gene
 > - Bayonet
 > - ProjectileWeapon
 > - Bipod
+
+---
+
+>> `MeleeStyles=` 
+>
+> Type: List\<String\>
+>
+> Set this to the types of melee styles for melee weapons you want to spawn in this pool
+>
+> Options:
+> - None
+> - Tactical
+> - Tool
+> - Improvised
+> - Medieval
+> - Shield
+> - PowerTool
+
+---
+
+>> `MeleeHandedness=` 
+>
+> Type: List\<String\>
+>
+> Set this to the handedness (number of hands used to hold) for melee weapons you want to spawn in this pool
+>
+> Options:
+> - None
+> - OneHanded
+> - TwoHanded
+
+---
+
+>> `MountTypes=` 
+>
+> Type: List\<String\>
+>
+> Set this to the types of mounts that can be attached to for attachments you want to spawn in this pool
+>
+> Options:
+> - None
+> - Picatinny
+> - Russian
+> - Muzzle
+> - Stock
+> - Bespoke
+
+---
+
+>> `PowerupTypes=` 
+>
+> Type: List\<String\>
+>
+> Set this to the types of powerups you want to spawn in this pool
+>
+> Options:
+> - None
+> - Health
+> - QuadDamage
+> - InfiniteAmmo
+> - Invicibility
+> - GhostMode
+> - FarOutMeat
+> - MuscleMeat
+> - HomeTown
+> - SnakeEye
+> - Blort
+> - Regen
+> - Cyclops
+> - WheredIGo
+> - ChillOut
+
+---
+
+>> `ThrownTypes=` 
+>
+> Type: List\<String\>
+>
+> Set this to the types of throwables you want to spawn in this pool
+>
+> Options:
+> - None
+> - ManualFuse
+> - Pinned
+> - Strange
+
+---
+
+>> `ThrownDamageTypes=` 
+>
+> Type: List\<String\>
+>
+> Set this to the damage types of throwables you want to spawn in this pool
+>
+> Options:
+> - None
+> - Kinetic
+> - Explosive
+> - Fire
+> - Utility
+
+---
+
+>> `Objs[]` 
+>
+> Type: List\<FVRObject\>
+>
+> Unused, but still ***must*** be declared in the character file

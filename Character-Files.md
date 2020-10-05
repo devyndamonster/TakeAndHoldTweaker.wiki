@@ -734,6 +734,30 @@ It has the following properties:
 
 ---
 
+>> `NumGuards=` 
+>
+> Type: Int
+>
+> Sets the number of defending sosigs that will spawn
+
+---
+
+>> `NumTurrets=` 
+>
+> Type: Int
+>
+> Sets the number of defending turrets that will spawn
+
+---
+
+>> `IFFUsed=` 
+>
+> Type: Int
+>
+> Sets the team that spawned defenders will be on. Default is 1, and the players IFF is 0.
+
+---
+
 >> `TurretType=` 
 >
 > Type: String (Enum)
@@ -808,3 +832,33 @@ It has the following properties:
 > - H_OberwurstSoldier_SMGNade
 > - H_OberwurstSoldier_Sniper
 
+## Hold Challenges
+
+The `HoldChallenge{ }` object holds properties such as what encryptions spawn, how many encryptions spawn, and what the attacking waves are. The hold challenge object itself only has one property: a list called `Phases[ ]`. The player will go on to complete each phase in order to complete the hold challenge.
+
+#### Inside a hold challenge is the following:
+
+---
+
+>> `Phases[ ]` 
+>
+> Type: List\<Phase\>
+>
+> The list of hold phases the character will go through (in order)
+
+---
+
+#### Inside a hold phase is the following:
+
+---
+
+>> `Encryption=` 
+>
+> Type: String (Enum)
+>
+> The type of encryption that will spawn during this phase
+>
+> Options:
+> - Static
+> - Hardened
+> - Swarm

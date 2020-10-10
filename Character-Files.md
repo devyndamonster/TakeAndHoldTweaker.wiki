@@ -773,64 +773,13 @@ It has the following properties:
 
 ---
 
->> `GuardType=` 
+>> `GID=` 
 >
 > Type: String (Enum)
 >
 > Sets the type of sosig defenders that will spawn
 >
 > Options:
-> - M_Swat_Scout
-> - M_Swat_Ranger
-> - M_Swat_Sniper
-> - M_Swat_Riflewiener
-> - M_Swat_Officer
-> - M_Swat_SpecOps
-> - M_Swat_Markswiener
-> - M_Swat_Shield
-> - M_Swat_Heavy
-> - M_Swat_Breacher
-> - M_Swat_Guard
-> - W_Green_Guard
-> - W_Green_Patrol
-> - W_Green_Officer
-> - W_Green_Riflewiener
-> - W_Green_Grenadier
-> - W_Green_HeavyRiflewiener
-> - W_Green_Machinegunner
-> - W_Green_Flamewiener
-> - W_Green_Antitank
-> - D_Gambler
-> - D_Bandito
-> - D_Gunfighter
-> - D_BountyHunter
-> - D_Sheriff
-> - D_Boss
-> - D_Sniper
-> - D_BountyHunterBoss
-> - J_Guard
-> - J_Patrol
-> - J_Grenadier
-> - J_Officer
-> - J_Commando
-> - J_Riflewiener
-> - J_Flamewiener
-> - J_Machinegunner
-> - J_Sniper
-> - H_BreadCrabZombie_Fast
-> - H_BreadCrabZombie_HEV
-> - H_BreadCrabZombie_Poison
-> - H_BreadCrabZombie_Standard
-> - H_BreadCrabZombie_Zombie
-> - H_CivicErection_Meathack
-> - H_CivicErection_Melee
-> - H_CivicErection_Pistol
-> - H_CivicErection_SMG
-> - H_OberwurstElite_AR2
-> - H_OberwurstSoldier_Shotgun
-> - H_OberwurstSoldier_SMG
-> - H_OberwurstSoldier_SMGNade
-> - H_OberwurstSoldier_Sniper
 
 ## Hold Challenges
 

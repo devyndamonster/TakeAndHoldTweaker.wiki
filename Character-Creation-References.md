@@ -1,4 +1,7 @@
 ## Sosig Enemy Types
+
+Not all of these Sosigs are setup properly for TNH, so some of these might not work!
+
 > - Misc_Elf
 > - D_Bandito
 > - D_Boss

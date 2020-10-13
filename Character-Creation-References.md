@@ -1,3 +1,9 @@
+## Object ID's
+
+These ID's can be used for manually setting what items can spawn in equipment pools.
+
+This includes ***every item in the game***. You can view it [here](https://github.com/devyndamonster/TakeAndHoldTweaker/blob/master/ObjectIDs.txt)
+
 ## TNH Default Icons
 
 These icons can be used for equipment pools by adding an '@' before the icon name in the `Icon` property.

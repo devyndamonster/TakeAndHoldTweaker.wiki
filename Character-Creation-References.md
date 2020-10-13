@@ -1,3 +1,71 @@
+## TNH Default Icons
+
+These icons can be used for equipment pools by adding an '@' before the icon name in the `Icon` property.
+
+For example: `Icon=@TNH_Icon_pistols`
+
+> - TNH_Icon_case_small
+> - TNH_Icon_case_big
+> - TNH_Icon_pistols
+> - TNH_Icon_revolver
+> - TNH_Icon_break_action
+> - TNH_Icon_tube_fed
+> - TNH_Icon_automatic_tube_fed_shotgun
+> - TNH_Icon_magazine_fed
+> - TNH_Icon_smg
+> - TNH_Icon_bolt_action_pistols
+> - TNH_Icon_bolt_action
+> - TNH_Icon_assault_rifle
+> - TNH_Icon_battle_rifle
+> - TNH_Icon_machinegun
+> - TNH_Icon_grenade_launcher
+> - TNH_Icon_six_shot_grenade_launcher
+> - TNH_Icon_rpg
+> - TNH_Icon_garage
+> - TNH_Icon_tactical
+> - TNH_Icon_improvised
+> - TNH_Icon_powerTool
+> - TNH_Icon_rail_adapters
+> - TNH_Icon_iron_sights
+> - TNH_Icon_foregrips
+> - TNH_Icon_attachable_stocks
+> - TNH_Icon_flashlight
+> - TNH_Icon_scopes
+> - TNH_Icon_suppressors
+> - TNH_Icon_reflex_sights
+> - TNH_Icon_laser
+> - TNH_Icon_muzzle_brake
+> - TNH_Icon_bayonet
+> - TNH_Icon_underbarrel_weapons
+> - TNH_Icon_grenade
+> - TNH_Icon_utility_grenade
+> - TNH_Icon_weiner_health
+> - TNH_Icon_weiner
+> - TNH_Icon_weiner_sword
+> - TNH_Icon_weiner_shield
+> - TNH_Icon_weiner_ammo
+> - TNH_Icon_automatic
+> - TNH_Icon_melee
+> - TNH_Icon_decorative
+> - TNH_Icon_machine
+> - TNH_Icon_carbine
+> - TNH_Icon_lever_action
+> - TNH_Icon_LeverActionShotgunIcon
+> - TNH_Icon_shotguns
+> - TNH_Icon_farm
+> - TNH_Icon_USP
+> - TNH_Icon_GravitonBeamer
+> - TNH_Icon_Crossbow
+> - TNH_Icon_SPAS12
+> - TNH_Icon_MP7
+> - TNH_Icon_SPAMM
+> - TNH_Icon_derringer
+> - TNH_Icon_smg_rifles
+> - Icon_QuestionMark
+> - TNH_Icon_medieval
+
+
+
 ## Sosig Enemy Types
 
 Not all of these Sosigs are setup properly for TNH, so some of these might not work!

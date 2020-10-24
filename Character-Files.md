@@ -2,7 +2,7 @@
 
 A character consists of two things at minimum:
 1. A picture named "thumb.png", which is the picture displayed in the TNH menu
-2. A text file named "character.txt", which holds all of the information about the character
+2. A JSON file named "character.json", which holds all of the information about the character
 
 Any custom loot pool icons will also go in the character file.
 

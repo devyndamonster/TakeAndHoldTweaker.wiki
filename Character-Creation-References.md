@@ -6,9 +6,7 @@ This includes ***every item in the game***. You can view it [here](https://githu
 
 ## TNH Default Icons
 
-These icons can be used for equipment pools by adding an '@' before the icon name in the `Icon` property.
-
-For example: `Icon=@TNH_Icon_pistols`
+These icons can be used for equipment pools by using the name in the `IconName` property.
 
 > - TNH_Icon_case_small
 > - TNH_Icon_case_big

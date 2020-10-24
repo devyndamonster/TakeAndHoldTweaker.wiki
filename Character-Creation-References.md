@@ -1,4 +1,4 @@
-## Character Creation Schema
+## Character Creation Tools
 
 For easy character creating you can use [this](https://github.com/devyndamonster/TakeAndHoldTweaker/blob/master/CustomCharacterSchema.json) JSON file as a schema in some JSON editors
 

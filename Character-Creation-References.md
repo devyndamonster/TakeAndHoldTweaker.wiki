@@ -1,3 +1,13 @@
+## Character Creation Schema
+
+For easy character creating you can use [this](https://github.com/devyndamonster/TakeAndHoldTweaker/blob/master/CustomCharacterSchema.json) JSON file as a schema in some JSON editors
+
+***NOTE:*** This schema is using 2019-09 format
+
+Here are some useful JSON editors:
+- [Visual JSON Editor](https://github.com/RicoSuter/VisualJsonEditor)
+- [Online JSON Editor](https://jsoneditoronline.org/#right=local.yoyako&left=local.keneye)
+
 ## Object ID's
 
 These ID's can be used for manually setting what items can spawn in equipment pools.

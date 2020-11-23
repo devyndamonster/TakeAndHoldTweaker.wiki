@@ -2,6 +2,8 @@
 
 For easy character creating you can use [this](https://github.com/devyndamonster/TakeAndHoldTweaker/blob/master/CustomCharacterSchema.json) JSON file as a schema in some JSON editors
 
+For sosig creation, you can use [this](https://github.com/devyndamonster/TakeAndHoldTweaker/blob/master/SosigTemplate.json) JSON schema
+
 ***NOTE:*** This schema is using 2019-09 format
 
 Here are some useful JSON editors:

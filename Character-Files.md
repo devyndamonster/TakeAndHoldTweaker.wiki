@@ -252,7 +252,7 @@ Equipment pools are objects which contain an ObjectTableDef for spawnable weapon
 >
 > Type: Int
 >
-> Sets how likely this pool is to appear. Default is usually 1, and higher values represent rarer pools
+> Sets how likely this pool is to appear. Default is usually 1, and smaller values represent rarer pools
 
 ---
 

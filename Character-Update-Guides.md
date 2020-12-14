@@ -13,3 +13,7 @@
 - Changes in equipment pools and tables (left is old, right is new)
 
 <a href="https://imgur.com/ajJqUDW"><img src="https://i.imgur.com/ajJqUDW.png" title="source: imgur.com" /></a>
+
+- Changes to levels
+
+<a href="https://imgur.com/a72J0Sh"><img src="https://i.imgur.com/a72J0Sh.png" title="source: imgur.com" /></a>

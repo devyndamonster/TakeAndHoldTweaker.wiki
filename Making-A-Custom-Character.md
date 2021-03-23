@@ -1,4 +1,4 @@
-## First things first
+## First Things First
 Character files are built as [Deli](https://github.com/Deli-Collective/Deli) mods, so you'll want to get comfortable with how Deli mods are created and formatted. You can find some information on building Deli mods [here](https://deli-collective.github.io/Deli/articles/preparing/index.html)
 
 Here is an example of what a characters Deli manifest file can look like:

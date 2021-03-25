@@ -1,4 +1,4 @@
-The [Visual JSON Editor](https://github.com/RicoSuter/VisualJsonEditor) can be an extremely useful tool for building your character files. It takes the plain text of a JSON file, and allows you you to edit it with a simple GUI. However, it is not without its quirks, and so I recommend reading through this article if you plan on using it.
+The [Visual JSON Editor](https://github.com/RicoSuter/VisualJsonEditor) can be an extremely useful tool for building your character files. It takes the plain text of a JSON file, and allows you you to edit it with a simple GUI. However, it is not without some quirks, and so I recommend reading through this article if you plan on using it.
 
 ## Known Quirks
 

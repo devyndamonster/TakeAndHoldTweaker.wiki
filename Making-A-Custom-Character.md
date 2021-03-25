@@ -39,7 +39,7 @@ Characters have two base requirements, a `character.json` file containing inform
 
 The `character.json` file can be made in several different ways. One option is to use one of generated default character files found in the `TNH_Tweaker/DefaultCharacters` folder, and change the properties to your liking.
 
-Another option is to build a character file from the provided [`CustomCharacterSchema.json`](https://github.com/devyndamonster/TakeAndHoldTweaker/blob/master/Schemas/CustomCharacterSchema.json) using JSON editors such the [Visual JSON Editor](https://github.com/RicoSuter/VisualJsonEditor)
+Another option is to build a character file from the provided [`CustomCharacterSchema.json`](https://github.com/devyndamonster/TakeAndHoldTweaker/blob/master/Schemas/CustomCharacterSchema.json) using JSON editors such the [Visual JSON Editor](https://github.com/RicoSuter/VisualJsonEditor). If you plan on using this editor, make sure you check out the wiki page on [Quirks of the Visual JSON Editor](https://github.com/devyndamonster/TakeAndHoldTweaker/wiki/Quirks-of-the-Visual-JSON-Editor)
 
 You can find more info about making the `character.json` file here [INSERT LINK TO CHARACTER FILE WIKI PAGE]
 

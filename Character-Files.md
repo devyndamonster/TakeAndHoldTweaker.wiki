@@ -122,7 +122,7 @@
 
 >> `ValidAmmoEras` 
 >
-> Type: List<FVRObject.OTagEra>
+> Type: List\<FVRObject.OTagEra\>
 >
 > A list of eras which ammo can spawn from
 >
@@ -142,7 +142,7 @@
 
 >> `ValidAmmoSets` 
 >
-> Type: List<FVRObject.OTagSet>
+> Type: List\<FVRObject.OTagSet\>
 >
 > A list of sets which ammo can spawn from
 >
@@ -159,7 +159,7 @@
 
 >> `GlobalAmmoBlacklist` 
 >
-> Type: List<String>
+> Type: List\<String\>
 >
 > A list of ObjectID strings which will prevent given ammo objects from spawning during TNH. This can be used to prevent ammo such as 12G flares from spawning
 
@@ -167,7 +167,7 @@
 
 >> `MagazineBlacklist` 
 >
-> Type: List<MagazineBlacklistEntry>
+> Type: List\<MagazineBlacklistEntry\>
 >
 > A list of blacklist entries, which will prevent given magazines and clips from spawning with a given gun
 >
@@ -183,6 +183,24 @@
 >     "ClipBlacklist": []
 >   }
 > ]
+
+---
+
+>> `RequireSightTable` 
+>
+> Type: EquipmentGroup
+>
+> Any guns or items that are set to require sights (such as rifles with no iron sights) will spawn with a sight from this equipment group
+
+---
+
+>> `PrimaryWeapon` 
+>
+> Type: LoadoutEntry
+>
+> When TNH begins, an item from this loadout entry will spawn in the starting room
+>
+> Note: Items from this pool will spawn in a large weapons case
 
 ---
 

@@ -198,237 +198,90 @@
 >
 > Type: LoadoutEntry
 >
-> When TNH begins, an item from this loadout entry will spawn in the starting room
+> If `HasPrimaryWeapon` is true, an item from this loadout entry will spawn in the starting room of TNH
 >
-> Note: Items from this pool will spawn in a large weapons case
+> Note: Items from this pool will spawn in a large weapon case
 
 ---
 
->> `EquipmentPool{ }` 
+>> `SecondaryWeapon` 
 >
-> Type: EquipmentPoolDef
+> Type: LoadoutEntry
 >
-> An object which contains all of the equipment pools that can spawn at a TNH item spawner
+> If `HasSecondaryWeapon` is true, an item from this loadout entry will spawn in the starting room of TNH
+>
+> Note: Items from this pool will spawn in a small weapon case
 
 ---
 
->> `Progressions[ ]` 
+>> `TertiaryWeapon` 
 >
-> Type: List\<TNH_Progression\>
+> Type: LoadoutEntry
 >
-> A list of progressions that this character can go through
-> 
-> ***NOTE:*** Most characters will only have one entry in this list
-
+> If `HasTertiaryWeapon` is true, an item from this loadout entry will spawn in the starting room of TNH
+>
+> Note: Items from this pool will spawn on a table
 
 ---
 
->> `Progressions_Endless[ ]` 
+>> `PrimaryItem` 
 >
-> Type: List\<TNH_Progression\>
+> Type: LoadoutEntry
 >
-> Currently un-tested where this slots into progression (at start of run or after last level of normal progression?)
-
-## Starting Loadouts
-
-Starting loadouts are objects which decide what weapons and items the player starts with. These objects are properties of the character, just like the properties listed above. You can have the following starting loadout objects:
-1. `Weapon_Primary{ }`
-2. `Weapon_Secondary{ }`
-3. `Weapon_Tertiary{ }`
-4. `Item_Primary{ }`
-5. `Item_Secondary{ }`
-6. `Item_Tertiary{ }`
-7. `Item_Shield{ }`
-
-Below are the properties of a starting loadout:
+> If `HasPrimaryItem` is true, an item from this loadout entry will spawn in the starting room of TNH
+>
+> Note: Items from this pool will spawn on a table
 
 ---
 
->> `ListOverride[]` 
+>> `SecondaryItem` 
 >
-> Type: List\<FVRObject\>
+> Type: LoadoutEntry
 >
-> This is currently unused (for now), but must still be declared in the character file
+> If `HasSecondaryItem` is true, an item from this loadout entry will spawn in the starting room of TNH
+>
+> Note: Items from this pool will spawn on a table
 
 ---
 
->> `Num_Mags_SL_Clips=` 
+>> `TertiaryItem` 
 >
-> Type: Int
+> Type: LoadoutEntry
 >
-> Sets the number of magazines or speed loaders the weapon starts with
+> If `HasTertiaryItem` is true, an item from this loadout entry will spawn in the starting room of TNH
+>
+> Note: Items from this pool will spawn on a table
 
 ---
 
->> `Num_Rounds=` 
+>> `Shield` 
 >
-> Type: Int
+> Type: LoadoutEntry
 >
-> Sets the number of bullets a weapon starts with (possibly unused if spawned weapon takes magazines)
+> If `HasShield` is true, an item from this loadout entry will spawn in the starting room of TNH
+>
+> Note: Items from this pool between the two metal tables
 
 ---
 
->> `TableDefs[ ]` 
+>> `EquipmentPools` 
 >
-> Type: List\<ObjectTableDef\>
+> Type: List\<EquipmentPool\>
 >
-> A list of object tables which are used to determine what equipment could possibly spawn
-
-## Progression
-
-Progressions contain properties relating to the holds, supply points, and patrols of each level. Generally, there is only one progression entry in the `Progressions[ ]` list, and then entries in the `Levels[ ]` list is where the actual level-by-level properties are set.
-
-#### Inside a progression entry is the following:
+> A list of all the equipment pools that can spawn in a TNH constructor panel
 
 ---
 
->> `Levels[ ]` 
+>> `Levels` 
 >
 > Type: List\<Level\>
 >
-> The list of levels that the character will go through (in order)
+> A list of levels that the player will go through during standard TNH. Progression through these levels is in order. Any amount of levels can be in this list
 
 ---
 
-#### Inside a level entry is the following:
-
----
-
->> `NumOverrideTokensForHold=` 
+>> `LevelsEndless` 
 >
-> Type: Int
+> Type: List\<Level\>
 >
-> The number of tokens the character is rewarded for completing the levels `TakeChallenge{ }`
-
----
-
->> `@AdditionalSupplyPoints=` 
->
-> Type: Int
->
-> The number of additional supply points that will be spawned on top of the normal amount
-
----
-
->> `TakeChallenge{ }` 
->
-> Type: TNH_TakeChallenge
->
-> An object with properties for the defenses that are spawned at a hold point
-
----
-
->> `HoldChallenge{ }` 
->
-> Type: TNH_HoldChallenge
->
-> An object with properties for holding the hold point, such as encryptions and attacking waves
-
----
-
->> `SupplyChallenge{ }` 
->
-> Type: TNH_TakeChallenge
->
-> An object with properties for defenses spawned at supply points
-
----
-
->> `PatrolChallenge{ }` 
->
-> Type: TNH_PatrolChallenge
->
-> An object with properties for patrols that spawn
-
----
-
->> `TrapsChallenge{ }` 
->
-> Type: TNH_TrapsChallenge
->
-> An object with properties for... traps? I didn't know TNH had traps, but it's here, and you should still declare it just in case
-
-## Take Challenges
-
-The `TakeChallenge{ }` object is used for both defenses spawned at hold points, as well as defenses spawned at supply points.
-It has the following properties:
-
----
-
->> `NumGuards=` 
->
-> Type: Int
->
-> Sets the number of defending sosigs that will spawn
-
----
-
->> `NumTurrets=` 
->
-> Type: Int
->
-> Sets the number of defending turrets that will spawn
-
----
-
->> `IFFUsed=` 
->
-> Type: Int
->
-> Sets the team that spawned defenders will be on. Default is 1, and the players IFF is 0.
-
----
-
->> `TurretType=` 
->
-> Type: String (Enum)
->
-> Sets the type of turrets that will spawn as defenses
->
-> Options:
-> - SMG
-> - FLAK
-> - Machinegun
-> - Flamethrower
-> - Suppression
-
----
-
->> `GID=` 
->
-> Type: String (Enum)
->
-> Sets the type of sosig defenders that will spawn
->
-> Options:
-
-## Hold Challenges
-
-The `HoldChallenge{ }` object holds properties such as what encryptions spawn, how many encryptions spawn, and what the attacking waves are. The hold challenge object itself only has one property: a list called `Phases[ ]`. The player will go on to complete each phase in order to complete the hold challenge.
-
-#### Inside a hold challenge is the following:
-
----
-
->> `Phases[ ]` 
->
-> Type: List\<Phase\>
->
-> The list of hold phases the character will go through (in order)
-
----
-
-#### Inside a hold phase is the following:
-
----
-
->> `Encryption=` 
->
-> Type: String (Enum)
->
-> The type of encryption that will spawn during this phase
->
-> Options:
-> - Static
-> - Hardened
-> - Swarm
+> Currently un-tested where this slots into progression (at start of run or after last level of normal progression?)

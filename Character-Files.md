@@ -1,5 +1,9 @@
 ## Basic Character Info
 
+This page contains all of the base properties of a character file. More detail about some of the used objects can be found by clicking the respective object type
+
+---
+
 >> `DisplayName` 
 >
 > Type: String

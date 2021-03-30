@@ -157,6 +157,14 @@
 
 ---
 
+>> `GlobalAmmoBlacklist` 
+>
+> Type: List<String>
+>
+> A list of ObjectID strings which will prevent given ammo objects from spawning during TNH. This can be used to prevent ammo such as 12G flares from spawning
+
+---
+
 >> `MagazineBlacklist` 
 >
 > Type: List<MagazineBlacklistEntry>

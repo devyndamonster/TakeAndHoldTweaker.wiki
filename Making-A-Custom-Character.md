@@ -41,7 +41,7 @@ The `character.json` file can be made in several different ways. One option is t
 
 Another option is to build a character file from the provided [`CustomCharacterSchema.json`](https://github.com/devyndamonster/TakeAndHoldTweaker/blob/master/Schemas/CustomCharacterSchema.json) using JSON editors such the [Visual JSON Editor](https://github.com/RicoSuter/VisualJsonEditor). If you plan on using this editor, make sure you check out the wiki page on [Quirks of the Visual JSON Editor](https://github.com/devyndamonster/TakeAndHoldTweaker/wiki/Quirks-of-the-Visual-JSON-Editor)
 
-You can find more info about making the `character.json` file here [INSERT LINK TO CHARACTER FILE WIKI PAGE]
+You can find more info about making the `character.json` file on the [Character File](https://github.com/devyndamonster/TakeAndHoldTweaker/wiki/Character-Files) wiki page
 
 Once you have your `character.json` and `thumb.png` files together in a folder, that folder must be referenced in the Deli manifest file, with the tag `h3vr.tnhtweaker.deli:character`
 

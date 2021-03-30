@@ -1,6 +1,6 @@
 ## Basic Character Info
 
->> `DisplayName=` 
+>> `DisplayName` 
 >
 > Type: String
 >
@@ -8,7 +8,7 @@
 
 ---
 
->> `Group=` 
+>> `CharacterGroup` 
 >
 > Type: Int
 >
@@ -16,23 +16,7 @@
 
 ---
 
->> `StartingTokens=` 
->
-> Type: Int
->
-> Sets the number of tokens a character starts with
-
----
-
->> `ForceAllAgentWeapons=` 
->
-> Type: Bool
->
-> Unkown what this does, but is normally set to false
-
----
-
->> `Description=` 
+>> `Description` 
 >
 > Type: String
 >
@@ -40,7 +24,39 @@
 
 ---
 
->> `UsesPurchasePriceIncrement=` 
+>> `TableID` 
+>
+> Type: String
+>
+> The name of the score board group. Usually sufficient to make this the same as characters name
+
+---
+
+>> `StartingTokens` 
+>
+> Type: Int
+>
+> Sets the number of tokens a character starts with
+
+---
+
+>> `ForceAllAgentWeapons` 
+>
+> Type: Bool
+>
+> Unknown what this does, but is normally set to false
+
+---
+
+>> `ForceDisableOutfitFunctionality` 
+>
+> Type: Bool
+>
+> When true, sosig clothing such as balaklavas will not turn the sosig invisible
+
+---
+
+>> `UsesPurchasePriceIncrement` 
 >
 > Type: Bool
 >
@@ -48,59 +64,117 @@
 
 ---
 
->> `Has_Weapon_Primary=` 
+>> `HasPrimaryWeapon` 
 >
 > Type: Bool
 >
-> If true, the player will spawn with an item chosen from the `Weapon_Primary{ }` object
+> If true, the player will spawn with an item chosen from the `PrimaryWeapon` pool
 
 ---
 
->> `Has_Weapon_Secondary=` 
+>> `HasSecondaryWeapon` 
 >
 > Type: Bool
 >
-> If true, the player will spawn with an item chosen from the `Weapon_Secondary{ }` object
+> If true, the player will spawn with an item chosen from the `SecondaryWeapon` pool
 
 ---
 
->> `Has_Weapon_Tertiary=` 
+>> `HasTertiaryWeapon` 
 >
 > Type: Bool
 >
-> If true, the player will spawn with an item chosen from the `Weapon_Tertiary{ }` object
+> If true, the player will spawn with an item chosen from the `TertiaryWeapon` pool
 
 ---
 
->> `Has_Item_Primary=` 
+>> `HasPrimaryItem` 
 >
 > Type: Bool
 >
-> If true, the player will spawn with an item chosen from the `Item_Primary{ }` object
+> If true, the player will spawn with an item chosen from the `PrimaryItem` pool
 
 ---
 
->> `Has_Item_Secondary=` 
+>> `HasSecondaryItem` 
 >
 > Type: Bool
 >
-> If true, the player will spawn with an item chosen from the `Item_Secondary{ }` object
+> If true, the player will spawn with an item chosen from the `SecondaryItem` pool
 
 ---
 
->> `Has_Item_Tertiary=` 
+>> `HasTertiaryItem` 
 >
 > Type: Bool
 >
-> If true, the player will spawn with an item chosen from the `Item_Tertiary{ }` object
+> If true, the player will spawn with an item chosen from the `TertiaryItem` pool
 
 ---
 
->> `Has_Item_Shield=` 
+>> `HasShield` 
 >
 > Type: Bool
 >
-> If true, the player will spawn with an item chosen from the `Item_Shield{ }` object
+> If true, the player will spawn with an item chosen from the `Shield` pool
+
+---
+
+>> `ValidAmmoEras` 
+>
+> Type: List<FVRObject.OTagEra>
+>
+> A list of eras which ammo can spawn from
+>
+> Options:
+> - None
+> - Colonial
+> - WildWest
+> - TurnOfTheCentury
+> - WW1
+> - WW2
+> - PostWar
+> - Modern
+> - Futuristic
+> - Medieval
+
+---
+
+>> `ValidAmmoSets` 
+>
+> Type: List<FVRObject.OTagSet>
+>
+> A list of sets which ammo can spawn from
+>
+> Options:
+> - Real
+> - GroundedFictional
+> - SciFiFictional
+> - Meme
+> - MF
+> - Holiday
+> - TNH
+
+---
+
+>> `MagazineBlacklist` 
+>
+> Type: List<MagazineBlacklistEntry>
+>
+> A list of blacklist entries, which will prevent given magazines and clips from spawning with a given gun
+>
+> Here is an example of preventing SKS magazines from spawning with a default SKS
+> ```
+> "MagazineBlacklist": [
+>   {
+>     "FirearmID": "SKSClassic",
+>     "MagazineBlacklist": [
+>       "MagazineSKSModern10rnd",
+>       "MagazineSKSModern20rnd"
+>     ],
+>     "ClipBlacklist": []
+>   }
+> ]
 
 ---
 

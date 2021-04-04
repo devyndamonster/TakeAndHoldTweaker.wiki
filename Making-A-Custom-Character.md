@@ -16,13 +16,11 @@ Here is an example of what a characters Deli manifest file can look like:
     "Devyn Myers" 
   ],
   "assets": {
-    "patcher": {},
     "setup": {
       "ComradeKolbasa/*sosig*.json": "h3vr.tnhtweaker.deli:sosig",
       "ComradeKolbasa/*vault*.json": "h3vr.tnhtweaker.deli:vault_file",
       "ComradeKolbasa/": "h3vr.tnhtweaker.deli:character"
-    },
-    "runtime": {}
+    }
   }
 
 }

@@ -1,4 +1,11 @@
-Equipment pools are the entries that appear at an object constructor panel during TNH. If both the `PrimaryGroup` and `BackupGroup` are empty for a pool, that pool will not spawn. Also, the rarity of this pool appearing is determined by the `Rarity` of the `PrimaryGroup`
+Equipment pools are the entries that appear at an object constructor panel during TNH. 
+
+Some notes about Equipment Pools:
+
+- If both the `PrimaryGroup` and `BackupGroup` are empty for a pool, that pool will not spawn. 
+- The rarity of this pool appearing is determined by the `Rarity` of the `PrimaryGroup`
+
+Below are the properties of Equipment Pools:
 
 ---
 

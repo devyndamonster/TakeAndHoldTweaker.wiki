@@ -268,7 +268,7 @@ This page contains all of the base properties of a character file. More detail a
 
 >> `EquipmentPools` 
 >
-> Type: List\<EquipmentPool\>
+> Type: List\<[EquipmentPool](https://github.com/devyndamonster/TakeAndHoldTweaker/wiki/Equipment-Pools)\>
 >
 > A list of all the equipment pools that can spawn in a TNH constructor panel
 

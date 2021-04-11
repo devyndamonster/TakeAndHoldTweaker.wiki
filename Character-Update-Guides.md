@@ -17,3 +17,6 @@
 - Changes to levels
 
 <a href="https://imgur.com/a72J0Sh"><img src="https://i.imgur.com/a72J0Sh.png" title="source: imgur.com" /></a>
+
+## v1.5.0 -> v1.6.0
+[Here is a link to a community guide](https://docs.google.com/document/d/1bxtw071H8JPySXy4I1gGjhj8ebt34jLRagwv7avN5Ts/edit)

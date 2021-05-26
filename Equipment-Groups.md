@@ -80,39 +80,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `IsBlanked=` 
->
-> Type: Bool
->
-> Unknown what this does, but set to false by default
-
----
-
->> `SpawnsInSmallCase=` 
->
-> Type: Bool
->
-> If true, items from this object pool will spawn in a small case when purchased at the TNH item spawner
-
----
-
->> `SpawnsInLargeCase=` 
->
-> Type: Bool
->
-> If true, items from this object pool will spawn in a large case when purchased at the TNH item spawner
-
----
-
->> `UseIDListOverride=` 
->
-> Type: Bool
->
-> If true, this object pool will use items from the `IDOverride` list instead of automatically generating
-
----
-
->> `IDOverride=` 
+>> `IDOverride` 
 >
 > Type: List\<String\>
 >
@@ -120,7 +88,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `Eras=` 
+>> `Eras` 
 >
 > Type: List\<String\>
 >
@@ -140,7 +108,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `Sets=` 
+>> `Sets` 
 >
 > Type: List\<String\>
 >
@@ -157,7 +125,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `Sizes=` 
+>> `Sizes` 
 >
 > Type: List\<String\>
 >
@@ -175,7 +143,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `Actions=` 
+>> `Actions` 
 >
 > Type: List\<String\>
 >
@@ -196,7 +164,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `Modes=` 
+>> `Modes` 
 >
 > Type: List\<String\>
 >
@@ -211,7 +179,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `ExcludeModes=` 
+>> `ExcludedModes` 
 >
 > Type: List\<String\>
 >
@@ -226,7 +194,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `Feedoptions=` 
+>> `FeedOptions` 
 >
 > Type: List\<String\>
 >
@@ -242,7 +210,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `MountsAvailable=` 
+>> `MountsAvailable` 
 >
 > Type: List\<String\>
 >
@@ -258,7 +226,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `RoundPowers=` 
+>> `RoundPowers` 
 >
 > Type: List\<String\>
 >
@@ -278,7 +246,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `Features=` 
+>> `Features` 
 >
 > Type: List\<String\>
 >
@@ -306,7 +274,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `MeleeStyles=` 
+>> `MeleeStyles` 
 >
 > Type: List\<String\>
 >
@@ -323,7 +291,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `MeleeHandedness=` 
+>> `MeleeHandedness` 
 >
 > Type: List\<String\>
 >
@@ -336,7 +304,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `MountTypes=` 
+>> `MountTypes` 
 >
 > Type: List\<String\>
 >
@@ -352,7 +320,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `PowerupTypes=` 
+>> `PowerupTypes` 
 >
 > Type: List\<String\>
 >
@@ -377,7 +345,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `ThrownTypes=` 
+>> `ThrownTypes` 
 >
 > Type: List\<String\>
 >
@@ -391,7 +359,7 @@ Equipment groups are essentially loot pools, which can be automatically generate
 
 ---
 
->> `ThrownDamageTypes=` 
+>> `ThrownDamageTypes` 
 >
 > Type: List\<String\>
 >
@@ -403,11 +371,3 @@ Equipment groups are essentially loot pools, which can be automatically generate
 > - Explosive
 > - Fire
 > - Utility
-
----
-
->> `Objs[]` 
->
-> Type: List\<FVRObject\>
->
-> Unused, but still ***must*** be declared in the character file

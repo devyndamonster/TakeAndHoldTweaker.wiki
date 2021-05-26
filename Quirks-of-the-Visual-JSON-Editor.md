@@ -18,8 +18,8 @@ There are two options to deal with this issue:
 ---
 
 ### 2. Null Fields
-When the Visual JSON Editor creates a new object, all of the fields of that object are blank. For some variables, such as strings, this is perfectly fine. However, things like integers and enums get converted into `null`, which causes the character to be unreadable.
+When the Visual JSON Editor creates a new object, all of the fields of that object are blank. For some variables, such as strings and integers, this is perfectly fine. However, things like enums get converted into `null`, which causes the character to be unreadable.
 
 <a href="https://i.imgur.com/hTkQRVo.png"><img src="https://i.imgur.com/hTkQRVo.png" title="source: imgur.com" height="400"/></a>
 
-The only fix in this situation is to make sure that all numerical fields and enums have a value set (such as 0)
+The only fix in this situation is to make sure that all enum fields (any dropdowns) are set to a value

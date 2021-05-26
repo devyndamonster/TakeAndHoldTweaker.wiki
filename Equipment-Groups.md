@@ -1,20 +1,12 @@
-Equipment groups are essentially loot pools, which can be automatically generated based on set parameters, manually created using IDOverrides, or a mix of both.
+Equipment groups are essentially loot pools, which can be automatically generated based on set parameters, manually created using IDOverrides, or a mix of both. Equipment groups are primarily used as a singular container which decides what items can spawn, but they can also be chained together using `SubGroups` to create more advanced spawning behaviors.
 
 ---
 
->> `Icon=` 
+>> `Category` 
 >
-> Type: String
+> Type: FVRObject.ObjectCategory (Enum)
 >
-> This is the name of the icon (in your character file) that will be displayed in the TNH item spawner
-
----
-
->> `Category=` 
->
-> Type: String (Enum)
->
-> Set this to whatever category of item you want to spawn in this pool
+> This represents the category of items that will spawn in this group. This only affects automatically generated groups, and is ignored for IDOverrides
 >
 > Options:
 > - Uncategorized
@@ -30,28 +22,61 @@ Equipment groups are essentially loot pools, which can be automatically generate
 > - Powerup
 > - Target
 > - Tool
+> - Toy
 > - Firework
 > - Ornament
+> - Loot
+> - VFX
 
 ---
 
->> `MinAmmoCapacity=` 
+>> `Rarity` 
 >
-> Type: Int
+> Type: Float
 >
-> This is the minimum ammo capacity of weapons that will be added to the table
+> The rarity determines how likely it is for the equipment group to be spawned from. Higher rarity values equate to being more common
 >
-> ***NOTE:*** If you are spawning something other than weapons in this pool, set this to `-1`
+> When the equipment group is the `PrimaryGroup` for an `EquipmentPool`, the rarity represents the entire `EquipmentPool` chance of appearing in the object constructor
+>
+> When the equipment group is a subgroup, the rarity decides how likely it is for that subgroup to be spawned from instead of any item from the original equipment group
 
 ---
 
->> `MaxAmmoCapacity=` 
+>> `RequiredQuest` 
+>
+> Type: String
+>
+> When not empty, this equipment group will only be spawned from when the given quest is completed. If the given quest is not completed, this pool will be counted as empty, and is removed
+>
+> ***NOTE:*** Currently Unused, but any string within this field will mark the group as invalid. Please leave empty
+
+---
+
+>> `ItemsToSpawn` 
 >
 > Type: Int
 >
-> This is the maximum ammo capacity of weapons that will be added to the table
+> Determines how many items will spawn from this group. Each extra item spawned using this value is not guaranteed to be the same, and can spawn any item from this pool
+
+---
+
+>> `MinAmmoCapacity` 
 >
-> ***NOTE:*** If you are spawning something other than weapons in this pool, set this to `-1`
+> Type: Int
+>
+> This is the minimum ammo capacity of weapons that will be added to the group. This also affects the capacity of magazines that will spawn with firearms
+>
+> ***NOTE:*** If you are spawning something other than weapons in this pool, set this value to `-1`. Otherwise this pool may not automatically populate correctly
+
+---
+
+>> `MaxAmmoCapacity` 
+>
+> Type: Int
+>
+> This is the maximum ammo capacity of weapons that will be added to the group. This also affects the capacity of magazines that will spawn with firearms. If set to `-1`, ammo capacity will be ignored for spawned guns, allowing any magazines to spawn
+>
+> ***NOTE:*** If you are spawning something other than weapons in this pool, set this to `-1`. Otherwise this pool may not automatically populate correctly
 
 ---
 

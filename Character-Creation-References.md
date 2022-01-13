@@ -12,9 +12,8 @@ Here are some useful JSON editors:
 
 ## Object ID's
 
-These ID's can be used for manually setting what items can spawn in equipment pools.
+ObjectIDs can be found using the [H3VR Meta Viewer](https://devyndamonster.github.io/H3VR-Meta-Viewer/)
 
-This includes ***every item in the game***. You can view it [here](https://github.com/devyndamonster/TakeAndHoldTweaker/blob/master/ObjectIDs.txt)
 
 ## TNH Default Icons
 
